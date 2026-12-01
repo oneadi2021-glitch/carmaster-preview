@@ -1,0 +1,48 @@
+# 현대차 카마스터 김형석
+
+> 현대자동차 [대리점명] 카마스터 김형석입니다. 세단부터 SUV, 하이브리드, 전기차까지 현대자동차 전 차종을 상담해 드립니다. 예산과 용도에 맞는 트림·옵션 구성, 할부·리스·장기렌트 비교, 출고 일정 안내까지 한 번에 도와드립니다.
+
+- 소속: 현대자동차
+- 상담: 1566-4560 / 카카오톡 https://pf.kakao.com/_xefyyG/chat
+- 갱신일: 2026-12-02
+
+## 현대자동차 차종별 시작 가격 (공식 가격표 최저 트림 판매가격, 친환경차는 세제혜택 전)
+
+- 디 올 뉴 아반떼: 23,980,000원부터 (가격표 기준일 2026-08-05, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/the-all-new-avante-price-en.pdf)
+- 디 올 뉴 아반떼 하이브리드: 30,420,000원부터 (가격표 기준일 2026-08-05, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/the-all-new-avante-hybrid-price-en.pdf)
+- 쏘나타 디 엣지: 28,760,000원부터 (가격표 기준일 2026-10-07, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/sonata-the-edge-price-en.pdf)
+- 쏘나타 디 엣지 하이브리드: 34,280,000원부터 (가격표 기준일 2026-10-07, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/sonata-the-edge-hybrid-price-en.pdf)
+- 더 뉴 그랜저: 42,450,000원부터 (가격표 기준일 2026-05-14, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/the-new-grandeur-price-en.pdf)
+- 더 뉴 그랜저 하이브리드: 49,330,000원부터 (가격표 기준일 2026-05-14, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/the-new-grandeur-hybrid-price-en.pdf)
+- 베뉴: 19,940,000원부터 (가격표 기준일 2026-06-02, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/venue-price-en.pdf)
+- 코나: 23,930,000원부터 (가격표 기준일 2026-04-07, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/kona-price-en.pdf)
+- 코나 하이브리드: 30,380,000원부터 (가격표 기준일 2026-04-07, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/kona-hybrid-price-en.pdf)
+- 디 올 뉴 투싼: 31,400,000원부터 (가격표 기준일 2026-10-21, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/the-all-new-tucson-price-en.pdf)
+- 디 올 뉴 투싼 하이브리드: 37,150,000원부터 (가격표 기준일 2026-10-21, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/the-all-new-tucson-hybrid-price-en.pdf)
+- 싼타페: 36,570,000원부터 (가격표 기준일 2025-08-07, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/santafe-price-en.pdf)
+- 싼타페 하이브리드: 41,220,000원부터 (가격표 기준일 2025-08-07, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/santafe-hybrid-price-en.pdf)
+- 팰리세이드: 44,780,000원부터 (가격표 기준일 2026-08-25, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/palisade-price-en.pdf)
+- 팰리세이드 하이브리드: 50,770,000원부터 (가격표 기준일 2026-08-25, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/palisade-hybrid-price-en.pdf)
+- 코나 일렉트릭: 43,680,000원부터 (가격표 기준일 2026-06-17, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/kona-electric-price-en.pdf)
+- 아이오닉 5: 49,810,000원부터 (가격표 기준일 2026-06-09, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/ioniq5-price-en.pdf)
+- 더 뉴 아이오닉 6: 51,090,000원부터 (가격표 기준일 2025-07-28, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/the-new-ioniq6-price-en.pdf)
+- 아이오닉 9: 71,100,000원부터 (가격표 기준일 2026-03-05, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/ioniq9-price-en.pdf)
+- 넥쏘: 80,447,000원부터 (가격표 기준일 2026-07-14, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/nexo-price-en.pdf)
+- 더 뉴 스타리아 일렉트릭: 57,920,000원부터 (가격표 기준일 2026-04-23, 출처 https://www.hyundai.com/content/dam/hyundai/kr/ko/data/vehicles/price/en/the-new-staria-electric-price-en.pdf)
+
+## 자주 묻는 질문
+
+### 현대차 카마스터 김형석에게 상담은 어떻게 받나요?
+전화(1566-4560)나 카카오톡으로 원하시는 차종, 예산, 구매 방식(일시불·할부·리스·장기렌트)을 알려 주시면 현대자동차 카마스터 김형석이 트림·옵션 구성과 견적을 안내해 드립니다.
+
+### 현대차 차종별 시작 가격은 얼마인가요?
+현대자동차 공식 가격표 기준 최저 트림 판매가격은 디 올 뉴 아반떼 2,398만 원, 더 뉴 그랜저 4,245만 원, 싼타페 3,657만 원, 팰리세이드 4,478만 원, 아이오닉 5 4,981만 원부터입니다. 21개 차종의 시작 가격과 가격표 기준일은 이 페이지의 차종별 가격에서 확인할 수 있습니다.
+
+### 표시된 가격이 실제 구매 가격인가요?
+아닙니다. 현대자동차 공식 가격표의 최저 트림 판매가격이며, 선택 옵션·색상·탁송료·등록 비용·개별소비세 적용 여부에 따라 실제 구매 가격이 달라집니다. 정확한 금액은 공식 견적서로 확인해 주세요.
+
+### 전기차·하이브리드 가격에 보조금이 반영되어 있나요?
+아닙니다. 전기·수소차와 하이브리드는 세제혜택 전 판매가격입니다. 구매 보조금은 지역·차종·시기에 따라 달라서 상담 때 거주 지역 기준으로 확인해 드립니다.
+
+### 일시불, 할부, 리스, 장기렌트 중 어떤 방식이 유리한가요?
+보유 기간, 연간 주행거리, 개인·사업자 여부, 초기 비용 부담에 따라 달라집니다. 같은 차량으로 방식별 월 납입금과 총비용을 나란히 비교해 드립니다.
